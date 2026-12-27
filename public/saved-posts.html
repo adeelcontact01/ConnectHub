@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Saved Posts - ConnectHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>ConnectHub</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="trending.html">🔥 Trending</a>
+            <a href="profile.html">Profile</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="saved-posts.html" class="active">🔖 Saved Posts</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+
+    <main class="saved-page">
+
+        <section class="saved-hero">
+            <span class="saved-label">YOUR PERSONAL COLLECTION</span>
+            <h1>🔖 My Saved Posts</h1>
+            <p>Keep your favorite posts together and revisit them anytime.</p>
+        </section>
+
+        <section class="saved-content">
+
+            <div class="saved-heading">
+                <div>
+                    <h2>Saved Collection</h2>
+                    <p>Posts you've bookmarked</p>
+                </div>
+            </div>
+
+            <div id="savedPosts">
+                <p class="saved-loading">Loading saved posts...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="saved-posts.js"></script>
+
+</body>
+</html>

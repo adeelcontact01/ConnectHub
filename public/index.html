@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectHub - Social Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>ConnectHub</h2>
+
+<div class="post-search">
+    <input
+        type="text"
+        id="postSearchInput"
+        placeholder="Search posts..."
+    >
+    <button id="postSearchBtn">Search</button>
+</div>
+
+ <nav>
+    <a href="index.html">Home</a>
+    <a href="trending.html">🔥 Trending</a>
+
+    <span id="guestLinks">
+        <a href="login.html">Login</a>
+        <a href="register.html">Register</a>
+    </span>
+
+    <span id="userLinks" style="display: none;">
+        <a href="profile.html" id="profileName">
+    <img id="navProfilePicture"
+         src="https://placehold.co/40x40?text=Profile"
+         alt="Profile"
+         class="nav-profile-picture">
+    <span id="navProfileUsername">Profile</span>
+</a>
+        <a href="notifications.html">🔔 Notifications</a>
+        <a href="saved-posts.html">🔖 Saved Posts</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </span>
+</nav>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <h1>Welcome to ConnectHub</h1>
+            <p>Connect with friends, share your moments and build your community.</p>
+            <a href="register.html" class="btn">Join ConnectHub</a>
+        </section>
+
+        <section class="create-post">
+    <h2>Create a Post</h2>
+
+    <form id="createPostForm">
+        <textarea
+            id="postContent"
+            placeholder="What's on your mind?"
+            rows="4">
+        </textarea>
+
+        <label for="postImage">Upload Image:</label>
+        <input
+            type="file"
+            id="postImage"
+            accept="image/*">
+
+        <button type="submit">Publish Post</button>
+    </form>
+
+    <p id="postMessage"></p>
+</section>
+
+<section class="users-section">
+    <h2>Discover People</h2>
+
+    <div id="usersList">
+        <p>Loading users...</p>
+    </div>
+</section>
+
+<section class="search-users">
+    <h2>Search People</h2>
+
+    <input
+        type="text"
+        id="userSearchInput"
+        placeholder="Search by name or username...">
+
+    <div id="searchResults"></div>
+</section>
+
+        <section class="feed">
+            <h2>Latest Posts</h2>
+            <div id="posts">
+                <p>Loading posts...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

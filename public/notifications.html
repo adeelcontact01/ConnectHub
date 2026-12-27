@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications - ConnectHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>ConnectHub</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="trending.html">🔥 Trending</a>
+            <a href="profile.html">Profile</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+
+    <main class="notifications-page">
+
+        <section class="notifications-hero">
+            <span class="notifications-label">STAY CONNECTED</span>
+            <h1>🔔 My Notifications</h1>
+            <p>See what's happening in your ConnectHub community.</p>
+        </section>
+
+        <section class="notifications-panel">
+
+            <div class="notifications-heading">
+                <div>
+                    <h2>Recent Activity</h2>
+                    <p>Your latest community updates</p>
+                </div>
+
+                <button id="markReadBtn">
+                    ✓ Mark All as Read
+                </button>
+            </div>
+
+            <div id="notificationsList">
+                <p class="notification-loading">Loading notifications...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="notifications.js"></script>
+</body>
+</html>

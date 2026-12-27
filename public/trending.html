@@ -1,0 +1,49 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trending Posts - ConnectHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>ConnectHub</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="trending.html" class="active">🔥 Trending</a>
+        </nav>
+    </header>
+
+    <main class="trending-container">
+
+        <section class="trending-hero">
+            <div class="trending-hero-content">
+                <span class="trending-tag">CONNECTHUB COMMUNITY</span>
+                <h1>🔥 Trending Posts</h1>
+                <p>Discover what's popular in your community. Explore the posts everyone is talking about.</p>
+            </div>
+        </section>
+
+        <section class="trending-feed-section">
+            <div class="trending-section-heading">
+                <div>
+                    <h2>Popular right now</h2>
+                    <p>Posts ranked by likes from the community</p>
+                </div>
+                <span class="trending-live-label">● Community feed</span>
+            </div>
+
+            <div id="trendingPosts">
+                <p class="trending-loading">Loading trending posts...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="trending.js"></script>
+</body>
+</html>
+```

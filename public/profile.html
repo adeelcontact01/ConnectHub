@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - ConnectHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>ConnectHub</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="trending.html">🔥 Trending</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+
+    <main class="my-profile-container">
+
+        <section class="my-profile-hero">
+            <span class="profile-label">YOUR ACCOUNT</span>
+            <h1>My Profile</h1>
+            <p>Manage your profile and connect with your community.</p>
+        </section>
+
+        <section class="my-profile-card">
+
+            <div class="profile-picture-section">
+                <img
+                    id="profilePicturePreview"
+                    src="https://placehold.co/150x150?text=Profile"
+                    alt="Profile Picture">
+
+                <form id="profilePictureForm">
+                    <input
+                        type="file"
+                        id="profilePictureInput"
+                        accept="image/png, image/jpeg, image/webp"
+                        required>
+
+                    <button type="submit">Upload Profile Picture</button>
+                </form>
+
+                <p id="pictureMessage"></p>
+            </div>
+
+            <div id="profileDetails">
+                <p>Loading profile...</p>
+            </div>
+
+        </section>
+
+        <section class="profile-stats">
+
+            <div class="profile-stat-card">
+                <span>👥</span>
+                <h3 id="followersCount">0</h3>
+                <p>Followers</p>
+            </div>
+
+            <div class="profile-stat-card">
+                <span>🌐</span>
+                <h3 id="followingCount">0</h3>
+                <p>Following</p>
+            </div>
+
+        </section>
+
+        <section class="profile-follow-grid">
+
+            <div class="profile-list-card">
+                <h2>👥 My Followers</h2>
+                <div id="followersList">
+                    Loading followers...
+                </div>
+            </div>
+
+            <div class="profile-list-card">
+                <h2>🌐 Following</h2>
+                <div id="followingList">
+                    Loading following...
+                </div>
+            </div>
+
+        </section>
+
+        <section class="profile-edit-card">
+            <div class="profile-edit-heading">
+                <h2>✏️ Edit Profile</h2>
+                <p>Update your personal profile information.</p>
+            </div>
+
+            <form id="editProfileForm">
+
+                <label for="editName">Full Name</label>
+                <input
+                    type="text"
+                    id="editName"
+                    placeholder="Your Name"
+                    required>
+
+                <label for="editUsername">Username</label>
+                <input
+                    type="text"
+                    id="editUsername"
+                    placeholder="Username"
+                    required>
+
+                <label for="editBio">Bio</label>
+                <textarea
+                    id="editBio"
+                    placeholder="Write something about yourself..."
+                    rows="4"></textarea>
+
+                <button type="submit">Save Changes</button>
+
+            </form>
+
+            <p id="updateMessage"></p>
+        </section>
+
+    </main>
+
+    <script src="profile.js"></script>
+</body>
+</html>
