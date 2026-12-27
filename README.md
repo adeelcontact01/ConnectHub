@@ -15,6 +15,22 @@ A full-stack social media web application developed using Node.js, Express.js, M
 - Search Posts
 - Trending Posts
 - Responsive Design for Desktop and Mobile
+## 📸 Project Screenshots
+
+### 🏠 Home Page
+![Home Page](screenshots/home.png)
+
+### 🔥 Trending Posts
+![Trending Posts](screenshots/trending.png)
+
+### 👤 User Profile
+![User Profile](screenshots/profile.png)
+
+### 🔔 Notifications
+![Notifications](screenshots/notifications.png)
+
+### 🔖 Saved Posts
+![Saved Posts](screenshots/saved-posts.png)
 
 ## Technologies Used
 
